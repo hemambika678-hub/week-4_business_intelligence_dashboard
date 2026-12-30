@@ -1,0 +1,24 @@
+WEEK 4 — BUSINESS INTELLIGENCE DASHBOARD
+=========================================
+Dataset: Synthetic retail sales dataset
+Unique orders: 180
+Total sales: ₹13,941,722.55
+Total profit: ₹3,475,688.89
+Units sold: 1211
+Average order value: ₹77,454.01
+Profit margin: 24.93%
+
+Cleaning performed:
+- Removed 1 duplicate row.
+- Filled 1 missing City value with the most frequent city.
+- Exported cleaned data for Tableau.
+
+Dashboard components:
+- KPI cards
+- Sales by region
+- Sales by category
+- Monthly sales trend
+- Top 10 customers
+- Region and category filters
+
+Note: Tableau workbook has not been published. The included HTML dashboard is an interactive preview, not a Tableau Public workbook.

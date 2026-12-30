@@ -1,0 +1,13 @@
+Column,Description
+Order_ID,Unique sales order identifier
+Order_Date,Order date in YYYY-MM-DD format
+Customer,Customer label (synthetic)
+Region,Sales region
+City,City within region
+Category,Product category
+Product,Product name
+Quantity,Units sold
+Unit_Price_INR,Unit price in Indian rupees
+Discount_Rate,Discount as decimal fraction
+Sales_INR,Net sales after discount in INR
+Profit_INR,Estimated profit in INR

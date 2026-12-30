@@ -1,0 +1,181 @@
+Order_ID,Order_Date,Customer,Region,City,Category,Product,Quantity,Unit_Price_INR,Discount_Rate,Sales_INR,Profit_INR
+ORD0001,2026-06-13,Customer 07,North,Delhi,Office Supplies,Pens,4,289,0.2,924.8,501.75
+ORD0002,2026-03-01,Customer 23,North,Lucknow,Electronics,Headphones,7,15346,0.1,96679.8,16851.53
+ORD0003,2026-04-19,Customer 02,East,Bhubaneswar,Electronics,Wireless Mouse,6,7598,0.0,45588.0,11642.43
+ORD0004,2026-04-28,Customer 10,North,Jaipur,Electronics,Headphones,5,42098,0.05,199965.5,38628.75
+ORD0005,2026-01-21,Customer 22,South,Chennai,Furniture,Bookshelf,8,12654,0.1,91108.8,26955.42
+ORD0006,2026-06-15,Customer 08,North,Lucknow,Office Supplies,Printer Paper,9,1026,0.15,7848.9,2966.57
+ORD0007,2026-06-25,Customer 07,East,Kolkata,Electronics,Laptop,6,27190,0.05,154983.0,24120.86
+ORD0008,2026-06-17,Customer 19,West,Kolkata,Office Supplies,Desk Organizer,3,585,0.2,1404.0,621.82
+ORD0009,2026-04-13,Customer 03,East,Kolkata,Electronics,Headphones,8,6857,0.05,52113.2,10790.54
+ORD0010,2026-04-09,Customer 10,West,Ahmedabad,Furniture,Bookshelf,9,4453,0.2,32061.6,8759.94
+ORD0011,2026-04-22,Customer 12,South,Coimbatore,Electronics,Keyboard,9,12608,0.1,102124.8,17207.98
+ORD0012,2026-02-11,Customer 03,North,Lucknow,Furniture,Filing Cabinet,1,12594,0.05,11964.3,2967.84
+ORD0013,2026-05-05,Customer 18,North,Lucknow,Electronics,Wireless Mouse,11,32048,0.2,282022.4,45958.95
+ORD0014,2026-06-26,Customer 01,South,Bengaluru,Furniture,Filing Cabinet,11,12936,0.2,113836.8,44735.78
+ORD0015,2026-05-31,Customer 08,South,Bengaluru,Electronics,Laptop,2,42259,0.0,84518.0,13271.39
+ORD0016,2026-03-13,Customer 14,West,Mumbai,Office Supplies,Printer Paper,12,577,0.15,5885.4,3094.35
+ORD0017,2026-04-01,Customer 07,West,Pune,Furniture,Office Chair,11,3924,0.15,36689.4,9754.38
+ORD0018,2026-02-18,Customer 21,West,Mumbai,Furniture,Study Desk,5,8885,0.15,37761.25,9558.42
+ORD0019,2026-05-19,Customer 13,North,Delhi,Electronics,Wireless Mouse,7,32726,0.15,194719.7,30680.09
+ORD0020,2026-03-09,Customer 02,West,Pune,Furniture,Filing Cabinet,3,10422,0.0,31266.0,10170.68
+ORD0021,2026-01-13,Customer 04,West,Ahmedabad,Office Supplies,Printer Paper,1,460,0.0,460.0,225.95
+ORD0022,2026-05-26,Customer 22,South,Bengaluru,Office Supplies,Notebook Pack,10,1426,0.2,11408.0,5530.7
+ORD0023,2026-03-22,Customer 20,South,Coimbatore,Furniture,Study Desk,11,10530,0.1,104247.0,24475.23
+ORD0024,2026-05-25,Customer 27,North,Delhi,Office Supplies,Printer Paper,9,794,0.0,7146.0,3648.49
+ORD0025,2026-05-20,Customer 04,East,Patna,Office Supplies,Notebook Pack,11,1438,0.0,15818.0,8243.44
+ORD0026,2026-05-22,Customer 02,South,Coimbatore,Furniture,Study Desk,12,7371,0.1,79606.8,31225.14
+ORD0027,2026-01-24,Customer 03,West,Pune,Electronics,Laptop,6,9473,0.15,48312.3,10662.4
+ORD0028,2026-06-26,Customer 28,South,Bengaluru,Electronics,Keyboard,10,37110,0.05,352545.0,110160.02
+ORD0029,2026-01-11,Customer 08,East,Kolkata,Office Supplies,Printer Paper,11,1226,0.15,11463.1,3651.67
+ORD0030,2026-02-11,Customer 28,South,Coimbatore,Electronics,Wireless Mouse,12,22670,0.05,258438.0,70288.67
+ORD0031,2026-01-10,Customer 03,West,Mumbai,Electronics,Monitor,6,20900,0.0,125400.0,25229.73
+ORD0032,2026-03-13,Customer 09,East,Patna,Office Supplies,Desk Organizer,11,136,0.0,1496.0,605.66
+ORD0033,2026-01-10,Customer 02,North,Lucknow,Furniture,Bookshelf,12,14999,0.2,143990.4,35006.07
+ORD0034,2026-04-22,Customer 29,North,Lucknow,Office Supplies,Printer Paper,6,1440,0.1,7776.0,4034.53
+ORD0035,2026-03-18,Customer 06,East,Patna,Furniture,Bookshelf,7,4870,0.15,28976.5,10512.58
+ORD0036,2026-06-07,Customer 22,East,Bhubaneswar,Office Supplies,Notebook Pack,5,960,0.2,3840.0,1687.89
+ORD0037,2026-02-24,Customer 01,West,Ahmedabad,Electronics,Laptop,5,34680,0.05,164730.0,32764.27
+ORD0038,2026-01-12,Customer 29,South,Coimbatore,Office Supplies,Notebook Pack,8,866,0.15,5888.8,2226.52
+ORD0039,2026-01-28,Customer 18,West,Mumbai,Electronics,Headphones,8,4191,0.15,28498.8,8435.62
+ORD0040,2026-06-02,Customer 25,East,Bhubaneswar,Office Supplies,Desk Organizer,9,1052,0.15,8047.8,3143.35
+ORD0041,2026-05-14,Customer 05,West,Ahmedabad,Electronics,Keyboard,8,5977,0.1,43034.4,11169.47
+ORD0042,2026-03-01,Customer 13,West,Ahmedabad,Electronics,Wireless Mouse,2,28088,0.2,44940.8,10612.03
+ORD0043,2026-05-30,Customer 29,North,Lucknow,Furniture,Filing Cabinet,1,10484,0.15,8911.4,2504.41
+ORD0044,2026-02-26,Customer 20,West,Mumbai,Furniture,Filing Cabinet,8,13442,0.15,91405.6,23462.33
+ORD0045,2026-05-17,Customer 15,North,Jaipur,Office Supplies,Notebook Pack,2,357,0.15,606.9,284.13
+ORD0046,2026-03-25,Customer 03,East,Bhubaneswar,Furniture,Filing Cabinet,5,16111,0.2,64444.0,14890.33
+ORD0047,2026-06-16,Customer 15,North,Delhi,Electronics,Wireless Mouse,1,41619,0.05,39538.05,9281.91
+ORD0048,2026-06-29,Customer 30,East,Bhubaneswar,Electronics,Headphones,10,8406,0.0,84060.0,18143.24
+ORD0049,2026-04-07,Customer 19,West,Ahmedabad,Electronics,Laptop,10,42006,0.1,378054.0,63115.06
+ORD0050,2026-01-11,Customer 21,East,Patna,Furniture,Bookshelf,2,11881,0.15,20197.7,8598.69
+ORD0051,2026-04-28,Customer 08,South,Coimbatore,Electronics,Headphones,11,18600,0.15,173910.0,29802.57
+ORD0052,2026-01-23,Customer 12,East,Bhubaneswar,Electronics,Monitor,10,40898,0.0,408980.0,94484.53
+ORD0053,2026-03-08,Customer 08,East,Bhubaneswar,Office Supplies,Pens,9,471,0.0,4239.0,1743.1
+ORD0054,2026-06-26,Customer 12,West,Ahmedabad,Office Supplies,Desk Organizer,8,682,0.05,5183.2,1990.4
+ORD0055,2026-05-02,Customer 24,East,Bhubaneswar,Office Supplies,Pens,6,707,0.1,3817.8,1798.62
+ORD0056,2026-05-18,Customer 12,South,Chennai,Electronics,Monitor,5,39539,0.1,177925.5,25533.75
+ORD0057,2026-02-15,Customer 16,East,Kolkata,Office Supplies,Printer Paper,5,1213,0.1,5458.5,1817.05
+ORD0058,2026-01-27,Customer 03,North,Lucknow,Furniture,Filing Cabinet,8,11864,0.0,94912.0,23899.19
+ORD0059,2026-04-13,Customer 26,West,Mumbai,Office Supplies,Notebook Pack,3,254,0.05,723.9,288.42
+ORD0060,2026-06-08,Customer 25,South,Bengaluru,Furniture,Filing Cabinet,8,14751,0.2,94406.4,29245.68
+ORD0061,2026-02-23,Customer 16,South,Coimbatore,Office Supplies,Notebook Pack,3,1210,0.0,3630.0,1370.9
+ORD0062,2026-03-16,Customer 22,North,Delhi,Furniture,Bookshelf,12,3032,0.05,34564.8,9291.0
+ORD0063,2026-02-20,Customer 27,West,Mumbai,Office Supplies,Printer Paper,11,371,0.0,4081.0,1637.46
+ORD0064,2026-05-26,Customer 29,East,Bhubaneswar,Electronics,Monitor,12,20828,0.2,199948.8,44549.26
+ORD0065,2026-04-21,Customer 17,East,Patna,Furniture,Office Chair,2,1379,0.1,2482.2,681.33
+ORD0066,2026-06-16,Customer 28,West,Pune,Electronics,Headphones,7,42501,0.15,252880.95,65083.21
+ORD0067,2026-02-11,Customer 25,East,Bhubaneswar,Office Supplies,Desk Organizer,5,1206,0.0,6030.0,2829.16
+ORD0068,2026-04-14,Customer 02,North,Lucknow,Office Supplies,Desk Organizer,7,1141,0.1,7188.3,3159.18
+ORD0069,2026-02-22,Customer 01,East,Patna,Electronics,Keyboard,8,32666,0.2,209062.4,36820.81
+ORD0070,2026-05-22,Customer 16,West,Mumbai,Electronics,Laptop,8,8598,0.1,61905.6,14139.43
+ORD0071,2026-03-04,Customer 30,West,Ahmedabad,Electronics,Monitor,4,40180,0.0,160720.0,43438.67
+ORD0072,2026-05-10,Customer 18,East,Kolkata,Furniture,Bookshelf,10,16744,0.15,142324.0,52748.33
+ORD0073,2026-04-07,Customer 13,West,Pune,Electronics,Wireless Mouse,10,25998,0.0,259980.0,68304.09
+ORD0074,2026-04-09,Customer 05,South,Coimbatore,Electronics,Wireless Mouse,9,39578,0.15,302771.7,91452.77
+ORD0075,2026-04-15,Customer 13,South,Chennai,Furniture,Bookshelf,6,13724,0.0,82344.0,20912.21
+ORD0076,2026-03-23,Customer 28,West,Ahmedabad,Electronics,Headphones,2,16285,0.0,32570.0,7878.2
+ORD0077,2026-01-26,Customer 14,West,Mumbai,Office Supplies,Pens,1,194,0.1,174.6,85.37
+ORD0078,2026-05-25,Customer 09,South,Chennai,Electronics,Laptop,10,25970,0.2,207760.0,61131.06
+ORD0079,2026-06-20,Customer 28,North,Jaipur,Furniture,Study Desk,2,12023,0.1,21641.4,7626.62
+ORD0080,2026-03-19,Customer 22,South,Coimbatore,Furniture,Office Chair,4,12462,0.1,44863.2,17142.09
+ORD0081,2026-04-12,Customer 09,East,Kolkata,Office Supplies,Notebook Pack,10,551,0.2,4408.0,2214.87
+ORD0082,2026-06-23,Customer 24,South,Bengaluru,Electronics,Laptop,5,29789,0.1,134050.5,25224.99
+ORD0083,2026-04-17,Customer 26,South,Chennai,Electronics,Headphones,6,35689,0.05,203427.3,55687.28
+ORD0084,2026-03-17,Customer 04,East,Kolkata,Furniture,Office Chair,3,13722,0.1,37049.4,13309.92
+ORD0085,2026-04-27,Customer 11,East,Patna,Office Supplies,Pens,10,301,0.05,2859.5,898.48
+ORD0086,2026-06-06,Customer 04,South,Bengaluru,Electronics,Monitor,12,20704,0.05,236025.6,73601.65
+ORD0087,2026-01-25,Customer 20,South,Bengaluru,Electronics,Monitor,8,25214,0.05,191626.4,30780.09
+ORD0088,2026-04-15,Customer 21,East,Kolkata,Office Supplies,Pens,4,563,0.1,2026.8,838.86
+ORD0089,2026-04-02,Customer 26,North,Jaipur,Furniture,Study Desk,2,3703,0.05,7035.7,2199.76
+ORD0090,2026-03-27,Customer 26,South,Chennai,Office Supplies,Printer Paper,2,1280,0.05,2432.0,866.78
+ORD0091,2026-06-02,Customer 19,North,Jaipur,Electronics,Wireless Mouse,9,17326,0.0,155934.0,46199.41
+ORD0092,2026-03-24,Customer 04,North,Delhi,Furniture,Office Chair,3,17938,0.0,53814.0,14586.61
+ORD0093,2026-04-26,Customer 23,South,Bengaluru,Electronics,Headphones,5,30918,0.15,131401.5,22007.95
+ORD0094,2026-04-24,Customer 17,North,Delhi,Furniture,Study Desk,2,9711,0.2,15537.6,5829.82
+ORD0095,2026-03-17,Customer 13,West,Ahmedabad,Office Supplies,Desk Organizer,2,960,0.15,1632.0,560.01
+ORD0096,2026-04-17,Customer 04,North,Jaipur,Furniture,Bookshelf,11,12965,0.15,121222.75,31359.41
+ORD0097,2026-04-06,Customer 14,South,Bengaluru,Electronics,Headphones,9,37710,0.0,339390.0,83508.42
+ORD0098,2026-01-14,Customer 28,East,Patna,Furniture,Bookshelf,2,17326,0.05,32919.4,13115.87
+ORD0099,2026-05-23,Customer 30,East,Kolkata,Furniture,Study Desk,7,1560,0.1,9828.0,3804.89
+ORD0100,2026-03-28,Customer 17,East,Kolkata,Electronics,Wireless Mouse,10,43979,0.05,417800.5,77972.26
+ORD0101,2026-02-25,Customer 25,West,Pune,Furniture,Bookshelf,3,10911,0.2,26186.4,6463.62
+ORD0102,2026-06-08,Customer 04,North,Lucknow,Electronics,Keyboard,8,44280,0.2,283392.0,68136.52
+ORD0103,2026-03-30,Customer 10,West,Mumbai,Furniture,Filing Cabinet,9,10806,0.05,92391.3,28840.43
+ORD0104,2026-02-24,Customer 18,South,Coimbatore,Furniture,Bookshelf,2,16998,0.05,32296.2,10577.2
+ORD0105,2026-06-21,Customer 14,East,Kolkata,Furniture,Office Chair,7,15765,0.1,99319.5,31595.33
+ORD0106,2026-03-16,Customer 19,North,Jaipur,Electronics,Keyboard,3,41409,0.1,111804.3,34003.78
+ORD0107,2026-04-13,Customer 25,North,Jaipur,Furniture,Bookshelf,4,6209,0.2,19868.8,6516.19
+ORD0108,2026-03-31,Customer 03,East,Patna,Office Supplies,Printer Paper,4,604,0.05,2295.2,826.76
+ORD0109,2026-02-15,Customer 10,West,Pune,Office Supplies,Desk Organizer,11,1364,0.1,13503.6,5934.13
+ORD0110,2026-03-12,Customer 28,North,Jaipur,Office Supplies,Notebook Pack,5,157,0.0,785.0,305.23
+ORD0111,2026-01-24,Customer 04,West,Pune,Office Supplies,Notebook Pack,8,738,0.2,4723.2,2524.7
+ORD0112,2026-03-29,Customer 10,North,Lucknow,Office Supplies,Printer Paper,1,979,0.2,783.2,357.76
+ORD0113,2026-04-10,Customer 24,West,Pune,Office Supplies,Notebook Pack,11,214,0.1,2118.6,1014.73
+ORD0114,2026-06-18,Customer 18,South,Coimbatore,Electronics,Headphones,11,10168,0.15,95070.8,28215.94
+ORD0115,2026-04-07,Customer 11,East,Kolkata,Office Supplies,Notebook Pack,11,1121,0.1,11097.9,3464.85
+ORD0116,2026-05-05,Customer 11,South,Chennai,Electronics,Wireless Mouse,2,20285,0.2,32456.0,5507.08
+ORD0117,2026-06-08,Customer 15,South,Bengaluru,Furniture,Study Desk,3,6124,0.0,18372.0,5409.39
+ORD0118,2026-06-06,Customer 15,East,Patna,Furniture,Study Desk,9,10840,0.05,92682.0,21517.06
+ORD0119,2026-03-14,Customer 04,West,Ahmedabad,Office Supplies,Desk Organizer,3,592,0.0,1776.0,730.58
+ORD0120,2026-05-13,Customer 29,North,Jaipur,Electronics,Wireless Mouse,5,30346,0.15,128970.5,39141.46
+ORD0121,2026-03-31,Customer 27,North,Jaipur,Electronics,Monitor,9,25407,0.0,228663.0,57741.0
+ORD0122,2026-06-16,Customer 07,East,Kolkata,Electronics,Laptop,5,31862,0.15,135413.5,28333.56
+ORD0123,2026-02-08,Customer 27,West,Mumbai,Furniture,Study Desk,5,2264,0.15,9622.0,2951.58
+ORD0124,2026-05-08,Customer 22,North,Lucknow,Office Supplies,Printer Paper,12,959,0.0,11508.0,5130.94
+ORD0125,2026-06-21,Customer 13,North,Lucknow,Furniture,Office Chair,9,17324,0.2,124732.8,31075.15
+ORD0126,2026-04-06,Customer 02,East,Patna,Electronics,Keyboard,2,23496,0.0,46992.0,8511.65
+ORD0127,2026-04-01,Customer 07,East,Patna,Electronics,Monitor,12,32261,0.0,387132.0,73985.53
+ORD0128,2026-01-12,Customer 25,South,Chennai,Furniture,Bookshelf,9,16212,0.0,145908.0,59245.39
+ORD0129,2026-01-13,Customer 30,East,Bhubaneswar,Electronics,Keyboard,7,27115,0.1,170824.5,24723.39
+ORD0130,2026-05-13,Customer 10,East,Kolkata,Office Supplies,Desk Organizer,2,1197,0.1,2154.6,829.03
+ORD0131,2026-04-25,Customer 02,West,Mumbai,Office Supplies,Desk Organizer,6,802,0.2,3849.6,1174.1
+ORD0132,2026-01-20,Customer 13,West,Pune,Office Supplies,Printer Paper,1,151,0.05,143.45,65.76
+ORD0133,2026-05-26,Customer 09,North,Lucknow,Electronics,Monitor,6,25280,0.2,121344.0,35822.55
+ORD0134,2026-03-05,Customer 20,North,Delhi,Office Supplies,Printer Paper,8,1230,0.0,9840.0,4314.17
+ORD0135,2026-03-15,Customer 22,West,Mumbai,Electronics,Wireless Mouse,2,30525,0.0,61050.0,10629.27
+ORD0136,2026-03-30,Customer 08,North,Lucknow,Office Supplies,Pens,5,820,0.2,3280.0,1154.51
+ORD0137,2026-05-07,Customer 16,North,Jaipur,Office Supplies,Pens,8,1333,0.0,10664.0,3953.86
+ORD0138,2026-05-15,Customer 25,West,Pune,Office Supplies,Notebook Pack,3,1001,0.15,2552.55,843.64
+ORD0139,2026-05-22,Customer 17,South,Chennai,Furniture,Office Chair,2,5714,0.05,10856.6,2551.41
+ORD0140,2026-03-14,Customer 19,North,Jaipur,Electronics,Headphones,5,9103,0.2,36412.0,11039.5
+ORD0141,2026-02-09,Customer 07,South,Bengaluru,Office Supplies,Pens,10,246,0.0,2460.0,1190.24
+ORD0142,2026-05-27,Customer 10,West,Ahmedabad,Office Supplies,Notebook Pack,8,1394,0.1,10036.8,3801.46
+ORD0143,2026-04-27,Customer 11,North,Lucknow,Electronics,Wireless Mouse,8,28138,0.05,213848.8,55336.66
+ORD0144,2026-03-30,Customer 13,West,Mumbai,Furniture,Office Chair,6,15985,0.1,86319.0,36046.65
+ORD0145,2026-06-07,Customer 16,West,Mumbai,Electronics,Keyboard,10,21394,0.15,181849.0,25590.79
+ORD0146,2026-01-06,Customer 22,North,Jaipur,Office Supplies,Desk Organizer,4,179,0.0,716.0,242.93
+ORD0147,2026-05-01,Customer 07,East,Patna,Electronics,Laptop,7,9677,0.15,57578.15,14632.41
+ORD0148,2026-04-03,Customer 12,East,Kolkata,Furniture,Filing Cabinet,9,4593,0.0,41337.0,11044.16
+ORD0149,2026-02-06,Customer 05,South,Bengaluru,Office Supplies,Desk Organizer,9,159,0.05,1359.45,571.2
+ORD0150,2026-06-05,Customer 19,South,Coimbatore,Office Supplies,Pens,3,1295,0.1,3496.5,1494.89
+ORD0151,2026-03-18,Customer 01,West,Mumbai,Furniture,Bookshelf,11,14349,0.1,142055.1,40226.51
+ORD0152,2026-06-02,Customer 05,West,Pune,Office Supplies,Printer Paper,12,429,0.2,4118.4,1399.05
+ORD0153,2026-06-24,Customer 25,South,Chennai,Office Supplies,Notebook Pack,4,722,0.15,2454.8,1098.29
+ORD0154,2026-06-06,Customer 11,West,Ahmedabad,Office Supplies,Notebook Pack,12,504,0.2,4838.4,2025.5
+ORD0155,2026-02-14,Customer 08,West,Ahmedabad,Furniture,Bookshelf,11,9362,0.15,87534.7,34427.45
+ORD0156,2026-03-18,Customer 29,East,Patna,Electronics,Monitor,6,32344,0.1,174657.6,46842.8
+ORD0157,2026-04-12,Customer 09,East,Kolkata,Furniture,Office Chair,5,12049,0.1,54220.5,21730.66
+ORD0158,2026-05-24,Customer 02,East,Kolkata,Electronics,Headphones,12,39358,0.0,472296.0,94189.94
+ORD0159,2026-01-26,Customer 16,West,Pune,Office Supplies,Desk Organizer,2,1207,0.05,2293.3,757.71
+ORD0160,2026-06-16,Customer 02,South,Coimbatore,Furniture,Bookshelf,11,3631,0.2,31952.8,8950.05
+ORD0161,2026-02-14,Customer 11,West,Mumbai,Electronics,Monitor,8,13110,0.0,104880.0,27928.43
+ORD0162,2026-03-14,Customer 21,West,Ahmedabad,Office Supplies,Desk Organizer,3,638,0.05,1818.3,667.72
+ORD0163,2026-03-07,Customer 17,South,Chennai,Office Supplies,Pens,5,439,0.2,1756.0,602.75
+ORD0164,2026-03-25,Customer 09,North,Jaipur,Office Supplies,Notebook Pack,3,742,0.05,2114.7,926.91
+ORD0165,2026-03-26,Customer 13,East,Patna,Office Supplies,Notebook Pack,5,1498,0.05,7115.5,3367.75
+ORD0166,2026-06-25,Customer 12,East,Patna,Electronics,Keyboard,6,41180,0.05,234726.0,54908.81
+ORD0167,2026-04-17,Customer 04,West,Ahmedabad,Office Supplies,Printer Paper,4,1156,0.15,3930.4,1260.44
+ORD0168,2026-01-16,Customer 29,South,Bengaluru,Office Supplies,Printer Paper,3,984,0.0,2952.0,1262.84
+ORD0169,2026-05-11,Customer 01,West,Mumbai,Furniture,Study Desk,9,15668,0.0,141012.0,41635.69
+ORD0170,2026-04-12,Customer 29,East,Kolkata,Office Supplies,Printer Paper,10,947,0.1,8523.0,4559.26
+ORD0171,2026-01-18,Customer 03,West,Mumbai,Furniture,Filing Cabinet,3,14474,0.15,36908.7,8823.52
+ORD0172,2026-06-24,Customer 01,South,Bengaluru,Furniture,Office Chair,3,13579,0.05,38700.15,15432.89
+ORD0173,2026-03-18,Customer 24,West,Ahmedabad,Office Supplies,Desk Organizer,9,586,0.15,4482.9,1415.02
+ORD0174,2026-01-29,Customer 02,North,Lucknow,Furniture,Office Chair,4,2904,0.2,9292.8,2904.09
+ORD0175,2026-03-04,Customer 19,North,Jaipur,Furniture,Study Desk,9,2549,0.2,18352.8,7270.33
+ORD0176,2026-03-23,Customer 24,East,Kolkata,Furniture,Study Desk,11,7943,0.1,78635.7,25317.14
+ORD0177,2026-02-14,Customer 06,West,Ahmedabad,Furniture,Office Chair,6,13189,0.1,71220.6,25361.68
+ORD0178,2026-05-18,Customer 13,West,Mumbai,Electronics,Keyboard,12,10360,0.2,99456.0,24438.13
+ORD0179,2026-03-04,Customer 02,East,Kolkata,Furniture,Office Chair,8,3729,0.05,28340.4,10294.69
+ORD0180,2026-01-19,Customer 24,South,Bengaluru,Office Supplies,Printer Paper,8,700,0.0,5600.0,2041.93
